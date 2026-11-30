@@ -29,6 +29,11 @@
 ! ===== ショート動画・ホームタブのコンテンツ (ドメイン名からの推定。実機未検証) =====
 ! ホームタブ用の配信元 (line-home.flvcdn.net と対になる旧CDN側)
 ||line-home.line-scdn.net^
+! 未知のホームタブ系サブドメインもまとめてブロック
+||line-home*.flvcdn.net^
+||line-home*.line-scdn.net^
+||*hometab*.line.me^
+||*hometab*.line-apps.com^
 ! 公式アカウント投稿の動画・画像
 ||oa-post-media.flvcdn.net^
 ! ニュース用の画像・動画
@@ -46,10 +51,37 @@
 ! ===== LINE NEWS =====
 ||ch-news.line-apps.com^
 ||news.line.me^
+||news.line-apps.com^
+||news-obs.line-scdn.net^
 ||today.line.me^
+||today-obs.line-scdn.net^
+! 未知のニュース系サブドメインもまとめてブロック
+||*news*.line.me^
+||*news*.line-apps.com^
+||*news*.line-scdn.net^
 
 ! ===== LINEマンガ =====
 ||manga.line.me^
+||manga.line-scdn.net^
+||cdn-manga-stf-router-api.line-scdn.net^
+! 未知のマンガ系サブドメインもまとめてブロック
+||*manga*.line.me^
+||*manga*.line-apps.com^
+||*manga*.line-scdn.net^
+
+! ===== ミニアプリ (LIFF) =====
+! 注意: 公式アカウントの予約・会員証・クーポンなど、LINE内で開くミニアプリ全般が使えなくなる
+||liff.line.me^
+||miniapp.line.me^
+||liffsdk.line-scdn.net^
+||*liff*.line.me^
+||*liff*.line-apps.com^
+||*liff*.line-scdn.net^
+
+! ===== Web系サービス共通の静的ファイルCDN =====
+! ミニアプリ(LIFF SDK)・LINE STORE・ギフト・オープンチャット・ヘルプ等のWeb画面が使う。
+! 注意: 「LINEでログイン」のWeb画面もここを使うため、他サービスへのLINEログインが崩れる/失敗する可能性あり
+||static.line-scdn.net^
 
 ! ===== オープンチャット =====
 ||square-api.line.me^
@@ -66,6 +98,16 @@
 ||travel.line.me^
 ||points.line.me^
 ||search.line.me^
+
+! ===== YouTube / Instagram / Facebook の動画 (LINE以外。端末全体に効く) =====
+! YouTube: 動画ストリーム全般。通常動画・ショート・YouTube Music・他サイトの埋め込みも再生不可になる
+||googlevideo.com^
+! Facebook / Instagram: 動画専用の配信ホスト (video.xx.fbcdn.net, video-nrt1-1.xx.fbcdn.net など)
+||video*.fbcdn.net^
+||video*.cdninstagram.com^
+! 以下は画像と共用の配信元。上だけでは再生される動画が残る場合に有効化 (写真も表示されなくなる)
+! ||cdninstagram.com^
+! ||fbcdn.net^
 
 ! ===== 任意: 必要なら先頭の「! 」を外して有効化 =====
 ! スタンプ/着せかえショップ・LINE STORE (購入できなくなる。手持ちのスタンプ送受信には影響しない想定)
