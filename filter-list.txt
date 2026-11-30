@@ -94,6 +94,21 @@
 ! 注意: 「LINEでログイン」のWeb画面もここを使うため、他サービスへのLINEログインが崩れる/失敗する可能性あり
 ||static.line-scdn.net^
 
+! ===== AI Friends (AIキャラクターとのトーク) =====
+||ai-friends-web.line-apps.com^
+||ai-friends-obs.line-scdn.net^
+! 未知のAI Friends系サブドメインもまとめてブロック
+||*ai-friends*.line.me^
+||*ai-friends*.line-apps.com^
+||*ai-friends*.line-scdn.net^
+||*aifriends*.line.me^
+||*aifriends*.line-apps.com^
+||*aifriends*.line-scdn.net^
+
+! ===== LINE公式アカウントの画像 (用途は名前からの推定) =====
+! 注意: 公式アカウントのリッチメニュー・リッチメッセージ・クーポンの画像が表示されなくなる可能性あり
+||manager.line-scdn.net^
+
 ! ===== オープンチャット =====
 ||square-api.line.me^
 ||openchat.line.me^
