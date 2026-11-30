@@ -25,6 +25,8 @@
 ||crs-hometab-event.line.me^
 ||admeas.flvcdn.net^
 ||tag.flvcdn.net^
+! ソフトバンク保有ドメイン。Yahoo! JAPAN等から呼ばれる計測用と思われる通信
+||dm.slim01.jp^
 
 ! ===== ショート動画・ホームタブのコンテンツ (ドメイン名からの推定。実機未検証) =====
 ! ホームタブ用の配信元 (line-home.flvcdn.net と対になる旧CDN側)
@@ -108,6 +110,27 @@
 ||points.line.me^
 ||search.line.me^
 
+! ===== CDN (Akamai等) のCNAME中継名 =====
+! 上のドメインが経由する、そのサービス専用の中継名。別名のホストが同じ中継先を使っていても止められる。
+! 注意: 共用の中継名 (prd-real.default.verda2.akadns.net, *.akamaiedge.net, line-apps.com.akadns.net 等) は
+!       トークも使うため絶対に入れないこと
+||a.line.me.akadns.net^
+||a-jp.line.me.akadns.net^
+||da-flvcdn-net.flava.akadns.net^
+||line-home-flvcdn-net.flava.akadns.net^
+||prd-real.ad.verda2.akadns.net^
+||prd-real.linecrs-obs.verda2.akadns.net^
+||cac-linevoom.line.me.line-zero.akadns.net^
+||cac-timeline.line.me.line-zero.akadns.net^
+||prd-real.voom-obs.verda2.akadns.net^
+||ch-news.line-apps.com.edgekey.net^
+||today.line.me.edgekey.net^
+||prd-real.today-obs.verda2.akadns.net^
+||manga.line-scdn.net.edgekey.net^
+||prd-real.cdn-manga-stf-router-api.verda2.akadns.net^
+||liff.line.me.akadns.net^
+||search.line.me.akadns.net^
+
 ! ===== YouTube / Instagram / Facebook の動画 (LINE以外。端末全体に効く) =====
 ! YouTube: 動画ストリーム全般。通常動画・ショート・YouTube Music・他サイトの埋め込みも再生不可になる
 ||googlevideo.com^
@@ -128,7 +151,7 @@
 ! 以下は古い記事で紹介されているが、スタンプやプロフィール画像が表示されない等の副作用報告あり。非推奨
 ! ||obs.line-scdn.net^
 ! ||scdn.line-apps.com^
-! トークの通信に使われる可能性があるためブロックしないこと
+! トークと同じゲートウェイ (legy) に向くことをDNSで確認済み。ブロックしないこと
 ! ||gw.line.naver.jp^
 
 ! ===== 除外: 上位フィルタで line-scdn.net が広くブロックされた場合のトーク機能保護 =====
