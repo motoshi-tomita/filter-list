@@ -1,0 +1,69 @@
+! Title: LINE Chat-Only Filter List
+! Description: LINEの広告・VOOM・ニュース・マンガなど、トーク以外の機能をDNSレベルでブロックする (AdGuard DNS / AdGuard Home 用)
+! Based on: https://github.com/minimal-enginner/LINE-Ad-BlockList
+!
+! Lastupdate: 2026-11-30
+!
+! 注意:
+! - DNSブロックではタブ自体は消えません(中身が読み込まれなくなるだけです)。
+! - LINEのアップデートで効かなくなる/副作用が出る可能性があります。
+! - 反映にはLINEアプリの再起動(タスクキル)が必要です。
+
+! ===== 広告 (LINE-Ad-BlockList 由来) =====
+||im.c.yimg.jp^
+||ad.line-scdn.net^
+||linecrs.line-scdn.net^
+||a.line.me^
+||da.flvcdn.net^
+
+! ===== 広告の計測・イベント送信 =====
+||crs-event.line.me^
+||crs-hometab-event.line.me^
+
+! ===== LINE VOOM (動画・タイムライン) =====
+||linevoom.line.me^
+||voom-assets.line-scdn.net^
+||voom-obs.line-scdn.net^
+||timeline.line.me^
+||live.line.me^
+
+! ===== LINE NEWS =====
+||ch-news.line-apps.com^
+||news.line.me^
+||today.line.me^
+
+! ===== LINEマンガ =====
+||manga.line.me^
+
+! ===== オープンチャット =====
+||square-api.line.me^
+||openchat.line.me^
+
+! ===== その他のサービス (ギフト・ショッピング・音楽・占い・ゲーム・検索など) =====
+||gift.line.me^
+||shopping.line.me^
+||ec.line.me^
+||music.line.me^
+||fortune.line.me^
+||fortune-liff.line-apps.com^
+||game.line.me^
+||travel.line.me^
+||points.line.me^
+||search.line.me^
+
+! ===== 任意: 必要なら先頭の「! 」を外して有効化 =====
+! スタンプ/着せかえショップ・LINE STORE (購入できなくなる。手持ちのスタンプ送受信には影響しない想定)
+! ||stickershop.line.me^
+! ||themeshop.line.me^
+! ||store.line.me^
+! LINE Pay (決済が使えなくなる)
+! ||pay.line.me^
+! 以下は古い記事で紹介されているが、スタンプやプロフィール画像が表示されない等の副作用報告あり。非推奨
+! ||obs.line-scdn.net^
+! ||scdn.line-apps.com^
+! トークの通信に使われる可能性があるためブロックしないこと
+! ||gw.line.naver.jp^
+
+! ===== 除外: 上位フィルタで line-scdn.net が広くブロックされた場合のトーク機能保護 =====
+@@||profile.line-scdn.net^
+@@||stickershop.line-scdn.net^
