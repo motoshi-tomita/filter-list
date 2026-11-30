@@ -16,8 +16,9 @@
 ||a.line.me^
 ||da.flvcdn.net^
 
-! ===== ホーム画面 ====
+! ===== 手動追加 ====
 ||line-home.flvcdn.net^
+||lan.line.me^
 
 ! ===== 広告の計測・イベント送信 =====
 ||crs-event.line.me^
