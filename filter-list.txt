@@ -23,6 +23,18 @@
 ! ===== 広告の計測・イベント送信 =====
 ||crs-event.line.me^
 ||crs-hometab-event.line.me^
+||admeas.flvcdn.net^
+||tag.flvcdn.net^
+
+! ===== ショート動画・ホームタブのコンテンツ (ドメイン名からの推定。実機未検証) =====
+! ホームタブ用の配信元 (line-home.flvcdn.net と対になる旧CDN側)
+||line-home.line-scdn.net^
+! 公式アカウント投稿の動画・画像
+||oa-post-media.flvcdn.net^
+! ニュース用の画像・動画
+||news.line-scdn.net^
+! 動画配信用と思われるCDN。トークで受け取った動画が再生できなくなったら外すこと
+! ||vos.line-scdn.net^
 
 ! ===== LINE VOOM (動画・タイムライン) =====
 ||linevoom.line.me^
