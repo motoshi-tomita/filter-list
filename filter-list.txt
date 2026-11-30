@@ -77,6 +77,15 @@
 ||*liff*.line.me^
 ||*liff*.line-apps.com^
 ||*liff*.line-scdn.net^
+! ミニアプリタブのホーム画面 (ドメイン名からの推定。実機未検証)
+||mini.line-scdn.net^
+||mini*.line-scdn.net^
+||mini*.flvcdn.net^
+||*miniapp*.line.me^
+||*miniapp*.line-apps.com^
+! ショッピングタブのホーム画面・モール
+||ect-ls-home-frontend.line-scdn.net^
+||ect-mall-frontend.line-scdn.net^
 
 ! ===== Web系サービス共通の静的ファイルCDN =====
 ! ミニアプリ(LIFF SDK)・LINE STORE・ギフト・オープンチャット・ヘルプ等のWeb画面が使う。
